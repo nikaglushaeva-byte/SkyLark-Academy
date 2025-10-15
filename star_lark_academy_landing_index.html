@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StarLark Academy — Let your English take flight</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom colors and small utilities */
+    :root{
+      --navy:#071032;
+      --deep-purple:#4c2c80;
+      --star-teal:#3dd5c7;
+      --gold:#f3c46b;
+      --glass: rgba(255,255,255,0.06);
+    }
+    .star-bg{
+      background: radial-gradient(ellipse at 10% 10%, rgba(255,255,255,0.06), transparent 10%),
+                  radial-gradient(ellipse at 80% 80%, rgba(255,255,255,0.03), transparent 8%),
+                  linear-gradient(180deg,var(--navy), #0b1b40 60%, var(--deep-purple));
+      background-size: cover;
+    }
+    .star { box-shadow: 0 0 12px rgba(255,255,255,0.06); }
+  </style>
+</head>
+<body class="star-bg text-white antialiased leading-relaxed">
+  <header class="max-w-6xl mx-auto p-6 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3">
+      <div class="w-12 h-12 rounded-full bg-gradient-to-br from-purple-500 to-teal-400 flex items-center justify-center star">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden>
+          <path d="M12 2 L14.2 8.6 L21 9.2 L15.7 13.6 L17.4 20.2 L12 16.8 L6.6 20.2 L8.3 13.6 L3 9.2 L9.8 8.6 L12 2 Z" fill="white" opacity="0.95"/>
+        </svg>
+      </div>
+      <div>
+        <h1 class="text-xl font-semibold">StarLark Academy</h1>
+        <p class="text-xs text-gray-300 -mt-1">Creative English for kids & teens</p>
+      </div>
+    </a>
+
+    <div class="flex items-center gap-4">
+      <nav class="hidden md:flex gap-4 text-sm text-gray-200">
+        <a href="#programs" class="hover:underline">Programs</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2 text-sm">
+        <button id="lang-en" class="px-3 py-1 rounded-md bg-white/6 hover:bg-white/10">EN</button>
+        <button id="lang-ru" class="px-3 py-1 rounded-md bg-white/6 hover:bg-white/10">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="max-w-6xl mx-auto px-6">
+    <section class="grid md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight"> <span data-en>Let your English</span><span data-ru class="hidden">Пусть ваш английский</span> <span class="text-gradient bg-clip-text text-transparent" style="background:linear-gradient(90deg,var(--gold),#ffd58a);">take flight</span></h2>
+        <p class="mt-4 text-gray-200 max-w-xl" data-en>Creative, playful and skill-building English for kids & teens — lessons with art, stories and fun projects.</p>
+        <p class="mt-4 text-gray-200 max-w-xl hidden" data-ru>Креативные, игровые и развивающие уроки английского для детей и подростков — занятия с искусством, историями и проектами.</p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-teal-400 text-navy font-semibold">Sign up / Записаться</a>
+          <a href="#programs" class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-white/10">View programs / Программы</a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-3 gap-3 text-xs text-gray-300">
+          <div class="bg-white/3 p-3 rounded-lg">Live classes</div>
+          <div class="bg-white/3 p-3 rounded-lg">Project-based</div>
+          <div class="bg-white/3 p-3 rounded-lg">Small groups</div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="w-full aspect-[4/3] bg-gradient-to-tr from-purple-700 to-indigo-500 rounded-2xl p-6 star">
+          <div class="h-full w-full rounded-xl bg-[url('https://images.unsplash.com/photo-1526779259212-0a9b3f0f5a0f?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&s=9d4b6a9a3bb9d3c5e1f9c10fb0a1b2e6')] bg-cover bg-center opacity-40 rounded-xl"></div>
+          <div class="absolute bottom-6 left-6 text-sm">
+            <div class="text-gray-100 font-semibold">Creative lessons</div>
+            <div class="text-gray-300 text-xs">art, stories & games</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" class="py-8">
+      <h3 class="text-2xl font-bold">Programs / Программы</h3>
+      <p class="text-gray-300 mt-2 max-w-2xl" data-en>Tailored weekly programs for ages 6–8, 9–12 and 13–16. Each block includes vocabulary, creative project and a small performance.</p>
+      <p class="text-gray-300 mt-2 max-w-2xl hidden" data-ru>Индивидуальные еженедельные программы для возрастов 6–8, 9–12 и 13–16 лет. Каждый блок включает словарный запас, творческий проект и мини-выступление.</p>
+
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <article class="p-6 rounded-xl bg-white/4">
+          <h4 class="font-semibold">Little Stargazers (6–8)</h4>
+          <p class="text-sm mt-2 text-gray-200">Playful lessons with stories, songs and crafts.</p>
+          <div class="mt-4 text-sm text-gray-300">Weekly 45 min / small groups</div>
+        </article>
+
+        <article class="p-6 rounded-xl bg-white/4">
+          <h4 class="font-semibold">Young Explorers (9–12)</h4>
+          <p class="text-sm mt-2 text-gray-200">Project-based tasks: art + English, mini-research.</p>
+          <div class="mt-4 text-sm text-gray-300">Weekly 60 min / mixed-skills</div>
+        </article>
+
+        <article class="p-6 rounded-xl bg-white/4">
+          <h4 class="font-semibold">Skybound Teens (13–16)</h4>
+          <p class="text-sm mt-2 text-gray-200">Creative debates, portfolio projects and exam prep.</p>
+          <div class="mt-4 text-sm text-gray-300">Weekly 75 min / prep track</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-8">
+      <h3 class="text-2xl font-bold">About / О нас</h3>
+      <div class="mt-4 text-gray-300 max-w-3xl">
+        <p data-en>At StarLark Academy we blend creativity and language learning. Our teachers are artists, storytellers and experienced ESL instructors who design playful lessons that build real communication skills.</p>
+        <p class="hidden" data-ru>В StarLark Academy мы соединяем креатив и изучение языка. Наши преподаватели — артисты, рассказчики и опытные ESL-инструкторы, создающие игровые уроки, которые развивают коммуникативные навыки.</p>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-8">
+      <h3 class="text-2xl font-bold">Testimonials / Отзывы</h3>
+      <div class="mt-4 grid md:grid-cols-3 gap-4 text-gray-200">
+        <div class="p-4 bg-white/3 rounded-lg">"My daughter loves projects!" — Maria</div>
+        <div class="p-4 bg-white/3 rounded-lg">"Fun lessons and real results" — Alex</div>
+        <div class="p-4 bg-white/3 rounded-lg">"Supportive teachers and small groups" — Olya</div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-8">
+      <h3 class="text-2xl font-bold">Contact / Контакты</h3>
+      <p class="text-gray-300 mt-2">Ready to start? Leave your info and we'll reply within 24 hours.</p>
+
+      <form class="mt-6 grid md:grid-cols-2 gap-4" action="https://formspree.io/f/{your-id}" method="POST">
+        <input type="text" name="name" required placeholder="Name / Имя" class="p-3 rounded-lg bg-white/4" />
+        <input type="text" name="child_age" placeholder="Child age / Возраст ребёнка" class="p-3 rounded-lg bg-white/4" />
+        <input type="email" name="email" required placeholder="Email" class="p-3 rounded-lg bg-white/4" />
+        <input type="tel" name="phone" placeholder="Phone / Телефон" class="p-3 rounded-lg bg-white/4" />
+        <textarea name="message" placeholder="Message / Сообщение" class="p-3 rounded-lg bg-white/4 md:col-span-2"></textarea>
+        <div class="md:col-span-2 flex gap-3 items-center">
+          <button type="submit" class="px-6 py-3 rounded-lg bg-gold text-navy font-semibold">Send / Отправить</button>
+          <div class="text-xs text-gray-300">Or email us at <a href="mailto:hello@starlark.academy" class="underline">hello@starlark.academy</a></div>
+        </div>
+      </form>
+
+      <div class="mt-6 text-sm text-gray-400">Address: example city — add real address when ready</div>
+    </section>
+
+    <footer class="py-8 text-sm text-gray-400">© StarLark Academy — Creative English for kids & teens</footer>
+  </main>
+
+  <script>
+    // language toggle (simple)
+    const enBtn = document.getElementById('lang-en');
+    const ruBtn = document.getElementById('lang-ru');
+    function setLang(lang){
+      document.querySelectorAll('[data-en]').forEach(el=>{ el.style.display = (lang==='en')? '' : 'none'; });
+      document.querySelectorAll('[data-ru]').forEach(el=>{ el.style.display = (lang==='ru')? '' : 'none'; });
+    }
+    enBtn.addEventListener('click', ()=> setLang('en'));
+    ruBtn.addEventListener('click', ()=> setLang('ru'));
+    // default
+    setLang('ru');
+  </script>
+</body>
+</html>
